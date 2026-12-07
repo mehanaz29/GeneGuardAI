@@ -1,8 +1,7 @@
 🧬 GeneGuard AI
 GeneGuard AI is a Bioinformatics and Machine Learning web application built using Python.
 
-Features
-
+FEATURES
 DNA Statistics Analysis
 DNA Validation
 DNA to RNA Conversion
@@ -11,7 +10,7 @@ Disease Risk Prediction
 Mutation Percentage Calculator
 Risk Visualization Graph
 
-Technologies Used
+TECHNOLOGIES USED
 
 Python
 Biopython
@@ -19,7 +18,7 @@ Scikit-Learn
 Streamlit
 Matplotlib
 
-Project Structure
+PROJECT STRUCTURE
 
 app.py
 mutation.py
@@ -30,12 +29,12 @@ risk_prediction_v2.py
 mutation_percentage.py
 mutation_graph.py
 
-Future Improvements
+FUTURE IMPROVEMENTS
 
 Real genomic datasets
 Advanced disease prediction
 User authentication
 Cloud deployment
 
-Developer
+DEVELOPER
 Mehanaz
